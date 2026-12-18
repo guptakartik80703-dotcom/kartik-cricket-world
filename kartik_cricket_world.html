@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080808">
+<title>Kartik Cricket World</title>
+<style>
+:root{--bg:#080808;--panel:#151515;--red:#e31837;--gold:#f4c542;--muted:#b9b9b9;--line:#303030}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:#fff;font-family:Arial,"Noto Sans Devanagari",sans-serif;line-height:1.6}
+header{background:linear-gradient(120deg,#090909 45%,#30000b);border-bottom:3px solid var(--red);padding:18px 16px 28px}
+nav{max-width:1100px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.brand{font-weight:900;letter-spacing:1px;font-size:20px}.brand span{color:var(--red)}
+nav a{color:#eee;text-decoration:none;font-size:14px;margin:0 7px}
+.hero{max-width:1100px;margin:36px auto 10px;display:grid;grid-template-columns:1.1fr .9fr;gap:22px;align-items:center}
+.tag{color:var(--gold);font-weight:bold;letter-spacing:2px;font-size:12px}
+h1{font-size:clamp(34px,6vw,62px);line-height:1.05;margin:10px 0}h1 em{font-style:normal;color:var(--red)}
+.hero p{color:#ddd;max-width:620px}.btn{display:inline-block;background:var(--red);color:white;text-decoration:none;padding:11px 18px;border-radius:8px;font-weight:bold;margin:8px 8px 0 0;border:0;cursor:pointer}
+.hero-art{min-height:250px;border:1px solid #4a1a22;border-radius:18px;background:radial-gradient(circle at 70% 30%,#8c142b 0,#39101a 32%,#111 72%);display:flex;align-items:center;justify-content:center;text-align:center;padding:20px}
+.hero-art strong{font-size:clamp(34px,6vw,65px);display:block;line-height:1.1}.hero-art small{color:#f5d7dc}
+main{max-width:1100px;margin:auto;padding:24px 16px 60px}section{margin:34px 0;scroll-margin-top:20px}
+h2{font-size:27px;margin:0 0 14px}h2 span{color:var(--red)}.sub{color:var(--muted);margin-top:-8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:16px}
+.card h3{margin:5px 0 7px}.card p{color:#ccc;margin:0;font-size:14px}
+.icon{font-size:27px}.pill{display:inline-block;color:var(--gold);border:1px solid #6d5b20;border-radius:20px;padding:2px 9px;font-size:12px}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
+.photo{min-height:170px;border-radius:12px;border:1px solid #3b2529;background:linear-gradient(145deg,#4b0b1a,#171717 70%);display:flex;align-items:end;padding:13px;font-weight:bold}
+.photo small{display:block;color:#ddd;font-weight:normal}
+.laws{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:10px}
+.law{display:flex;gap:12px;background:#121212;border:1px solid #2c2c2c;border-radius:10px;padding:12px}
+.num{flex:0 0 34px;height:34px;border-radius:8px;background:#35101a;color:#ff637b;display:grid;place-items:center;font-weight:bold}
+.law b{display:block}.law p{margin:2px 0 0;color:#bbb;font-size:13px}
+.quizbox{max-width:650px}.quizbox label{display:block;padding:8px;border:1px solid #333;border-radius:8px;margin:7px 0;cursor:pointer}.quizbox input{accent-color:var(--red)}
+#result{color:var(--gold);font-weight:bold;margin-top:12px}
+footer{border-top:1px solid #333;padding:22px 16px;text-align:center;color:#aaa;font-size:13px}
+@media(max-width:700px){.hero{grid-template-columns:1fr;margin-top:24px}.hero-art{min-height:180px}nav a{margin:0 4px}.brand{width:100%}}
+</style>
+</head>
+<body>
+<header>
+<nav><div class="brand">KARTIK <span>CRICKET</span> WORLD 🏏</div>
+<div><a href="#home">होम</a><a href="#rcb">RCB</a><a href="#rules">42 नियम</a><a href="#quiz">क्विज</a></div></nav>
+<div class="hero" id="home">
+<div><div class="tag">CRICKET • LEARN • PLAY</div><h1>क्रिकेट की दुनिया,<br><em>एक ही जगह!</em></h1>
+<p>क्रिकेट के नियम आसान हिंदी में सीखें। RCB और विराट कोहली के लिए खास फैन सेक्शन भी देखें।</p>
+<a class="btn" href="#rules">नियम सीखें</a><a class="btn" href="#rcb" style="background:#292929;border:1px solid #555">RCB सेक्शन</a></div>
+<div class="hero-art"><div><strong>🔴 RCB ⚫</strong><small>PLAY BOLD • SUPPORT RCB</small><div style="font-size:48px;margin-top:12px">🏏</div></div></div>
+</div>
+</header>
+<main>
+<section id="rcb"><h2><span>RCB</span> फैन कॉर्नर</h2><p class="sub">Royal Challengers Bengaluru और विराट कोहली को समर्पित।</p>
+<div class="grid">
+<div class="card"><div class="icon">🔴⚫</div><h3>Royal Challengers Bengaluru</h3><p>RCB इंडियन प्रीमियर लीग (IPL) की क्रिकेट टीम है। टीम के रंग लाल और काले हैं।</p></div>
+<div class="card"><div class="icon">👑</div><h3>विराट कोहली</h3><p>विराट कोहली भारत के प्रसिद्ध बल्लेबाज हैं। उनकी बल्लेबाजी, निरंतरता और फिटनेस के लिए उन्हें जाना जाता है।</p></div>
+<div class="card"><div class="icon">🏆</div><h3>फैन गैलरी</h3><p>यहाँ अपनी पसंदीदा RCB और विराट कोहली की तस्वीरें जोड़ सकते हैं। तस्वीरों का उपयोग करने से पहले उनके अधिकार और अनुमति जाँचें।</p></div>
+</div>
+<div class="gallery" style="margin-top:14px">
+<div class="photo"><div>🏏<br>विराट कोहली<small>यहाँ विराट की फोटो जोड़ी जा सकती है</small></div></div>
+<div class="photo"><div>🔴⚫<br>RCB टीम<small>यहाँ RCB टीम की फोटो जोड़ी जा सकती है</small></div></div>
+<div class="photo"><div>🏟️<br>क्रिकेट स्टेडियम<small>यहाँ स्टेडियम की फोटो जोड़ी जा सकती है</small></div></div>
+</div>
+</section>
+<section id="rules"><h2>क्रिकेट के <span>42 आधिकारिक नियम</span></h2><p class="sub">नीचे MCC Laws of Cricket के 42 नियमों के नाम और उनका आसान परिचय दिया गया है।</p>
+<div class="laws" id="lawList"></div>
+</section>
+<section><h2>क्रिकेट के <span>फॉर्मेट</span></h2><div class="grid">
+<div class="card"><div class="icon">🔴</div><h3>टेस्ट क्रिकेट</h3><p>आमतौर पर पाँच दिन तक चलता है। हर टीम को दो पारियाँ मिल सकती हैं।</p></div>
+<div class="card"><div class="icon">⚪</div><h3>वनडे (ODI)</h3><p>हर टीम को 50 ओवर मिलते हैं।</p></div>
+<div class="card"><div class="icon">⚡</div><h3>T20</h3><p>हर टीम को 20 ओवर मिलते हैं।</p></div>
+</div></section>
+<section id="quiz"><h2>क्रिकेट <span>क्विज</span></h2><div class="card quizbox">
+<p><b>एक ओवर में कितनी वैध गेंदें होती हैं?</b></p>
+<label><input type="radio" name="q1" value="4"> 4 गेंदें</label><label><input type="radio" name="q1" value="6"> 6 गेंदें</label><label><input type="radio" name="q1" value="8"> 8 गेंदें</label>
+<button class="btn" onclick="checkQuiz()">जवाब जाँचें</button><div id="result"></div>
+</div></section>
+</main>
+<footer>© Kartik Cricket World • सीखें, खेलें और खेल भावना बनाए रखें।<br>यह एक फैन/शैक्षिक वेबसाइट है; RCB या BCCI की आधिकारिक वेबसाइट नहीं।</footer>
+<script>
+const laws=[
+["खिलाड़ी","टीम में खिलाड़ियों की संख्या और टीम की संरचना।"],["अंपायर","मैच में अंपायरों की भूमिका और जिम्मेदारियाँ।"],["स्कोरर","रनों, विकेटों और ओवरों का सही रिकॉर्ड रखना।"],["गेंद","क्रिकेट गेंद के आकार, वजन और बदलने के नियम।"],["बल्ला","बल्ले के आकार और सामग्री से जुड़े नियम।"],["पिच","पिच की लंबाई, चौड़ाई और तैयारी।"],["क्रीज़","पॉपिंग, बॉलिंग और रिटर्न क्रीज़ की जानकारी।"],["विकेट","तीन स्टंप और दो बेल्स से विकेट बनता है।"],["पिच की तैयारी और रखरखाव","मैच से पहले और दौरान पिच की देखभाल।"],["खेलने की सतह को ढकना","पिच को ढकने (कवर) से जुड़े नियम।"],["मैदान","खेल के मैदान की सीमा और स्थिति।"],["मैदान का चयन और तैयारी","मैदान तैयार करने की जिम्मेदारी।"],["इनिंग्स","पारी शुरू होने, समाप्त होने और घोषित करने के नियम।"],["फॉलो-ऑन","टेस्ट मैच में पर्याप्त बढ़त होने पर लागू हो सकता है।"],["घोषणा और पारी छोड़ना","कप्तान पारी घोषित या छोड़ सकता है।"],["खेल का समय","मैच के निर्धारित समय और अवधि।"],["खेल शुरू करना और रोकना","खेल शुरू, स्थगित और दोबारा शुरू करने के नियम।"],["मैदान में अभ्यास","मैच के दौरान अभ्यास पर पाबंदियाँ।"],["मैदान की सीमाएँ","बाउंड्री की पहचान और सीमा तय करना।"],["बाउंड्री और सीमा के बाहर","गेंद बाउंड्री पार करे तो रन कैसे मिलते हैं।"],["परिणाम","जीत, हार, टाई और ड्रॉ का फैसला।"],["ओवर","एक ओवर में छह वैध गेंदें होती हैं।"],["स्कोर करना","रन कैसे बनते और दर्ज होते हैं।"],["अनुमति से बने रन","रनों को कब और कैसे मान्यता मिलती है।"],["गेंदबाज का विकेट लेना","गेंदबाज किन तरीकों से बल्लेबाज को आउट कर सकता है।"],["अवैध गेंदें","नो-बॉल और वाइड जैसी गेंदों के नियम।"],["अपील","आउट के फैसले के लिए फील्डिंग टीम की अपील।"],["विकेट गिरना","बल्लेबाज के आउट होने की स्थिति।"],["बल्लेबाज की पारी","बल्लेबाज कब और कैसे आउट माना जाता है।"],["बल्लेबाज का मैदान से बाहर होना","बल्लेबाज के मैदान छोड़ने और लौटने के नियम।"],["बल्लेबाज की क्रीज़","बल्लेबाज कब क्रीज़ के अंदर माना जाता है।"],["फील्डिंग पक्ष का खिलाड़ी बदलना","फील्डर के आने-जाने और विकल्प के नियम।"],["फील्डर की पोज़िशन","फील्डिंग की जगह और सीमाओं से जुड़े नियम।"],["फील्डर का गेंद से संपर्क","फील्डर द्वारा गेंद रोकने या छूने के नियम।"],["फील्डर का हेलमेट","मैदान पर रखे हेलमेट से गेंद लगने के नियम।"],["फील्डिंग पक्ष के अनुचित व्यवहार","फील्डिंग टीम के अनुचित आचरण पर कार्रवाई।"],["बल्लेबाज का अनुचित व्यवहार","बल्लेबाज के अनुचित आचरण पर कार्रवाई।"],["फील्डर द्वारा रन आउट करना","रन आउट की परिस्थितियाँ और प्रक्रिया।"],["स्टंपिंग","विकेटकीपर द्वारा बल्लेबाज को स्टंप आउट करना।"],["रन आउट और स्टंपिंग के अलावा आउट","अन्य आउट होने के तरीकों के नियम।"],["अनुचित खेल","अनुचित खेल, समय बर्बाद करने और खतरनाक व्यवहार से जुड़े नियम।"],["खिलाड़ी का आचरण","खिलाड़ियों के व्यवहार और खेल भावना से जुड़े प्रावधान।"]
+];
+document.getElementById('lawList').innerHTML=laws.map((x,i)=>`<div class="law"><div class="num">${i+1}</div><div><b>${x[0]}</b><p>${x[1]}</p></div></div>`).join('');
+function checkQuiz(){const a=document.querySelector('input[name="q1"]:checked');document.getElementById('result').textContent=!a?'पहले एक जवाब चुनें।':a.value==='6'?'सही जवाब! एक ओवर में 6 वैध गेंदें होती हैं।':'फिर कोशिश करो! सही जवाब 6 गेंदें हैं।';}
+</script>
+</body>
+</html>
